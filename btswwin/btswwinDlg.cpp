@@ -437,6 +437,9 @@ BOOL CbtswwinDlg::OnSwitchRadioCommand(UINT id)
 	return TRUE;
 }
 
+
+// Test modification for Parsonal Access Token "RadioMgr for VS"
+// See https://github.com/settings/personal-access-tokens
 UINT CbtswwinDlg::OnPowerBroadcast(UINT nPowerEvent, LPARAM nEventData)
 {
 	if(nPowerEvent == PBT_POWERSETTINGCHANGE) {
